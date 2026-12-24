@@ -1,9 +1,11 @@
-# 🚗 Global AutoValue
-### Smart Used Car Price Prediction
+🚗 Global AutoValue
+Smart Used Car Price Prediction
+Live Demo
+Click here to use Global AutoValue
 
-Global AutoValue is a Machine Learning project designed to estimate the market value of used cars based on their specifications and characteristics.
+Project Repository: GitHub
 
-The project uses a **Random Forest Regressor** to predict used car prices and provides an interactive web application built with **Streamlit**.
+Model: Hosted on Hugging Face
 
 ## 🎯 Project Objectives
 
