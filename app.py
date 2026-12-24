@@ -5,7 +5,16 @@ import numpy as np
 import joblib
 
 # Load trained model and preprocessing tools
-artifacts = joblib.load("global_autovalue_model.pkl")
+import os
+import joblib
+from huggingface_hub import hf_hub_download
+
+model_path = hf_hub_download(
+    repo_id="anaselremaly2006/Global-AutoValue-Model",
+    filename="global_autovalue_model.pkl"
+)
+
+artifacts = joblib.load(model_path)
 
 model = artifacts["model"]
 
