@@ -2,6 +2,7 @@
 Smart Used Car Price Prediction
 Live Demo
 Click here to use Global AutoValue
+https://global-autovalue.streamlit.app/
 
 Project Repository: GitHub
 
